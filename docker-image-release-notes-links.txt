@@ -1,0 +1,2 @@
+ghcr.io/starosdev/scrutiny:latest-omnibus https://github.com/Starosdev/scrutiny/releases
+
