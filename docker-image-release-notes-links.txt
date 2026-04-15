@@ -1,2 +1,14 @@
-ghcr.io/starosdev/scrutiny:latest-omnibus https://github.com/Starosdev/scrutiny/releases
-
+ghcr.io/starosdev/scrutiny https://github.com/Starosdev/scrutiny/releases
+adminer https://github.com/vrana/adminer/releases
+crowdsecurity/crowdsec https://github.com/crowdsecurity/crowdsec/releases
+ghcr.io/gethomepage/homepage https://github.com/gethomepage/homepage/releases
+ghcr.io/immich-app/immich-machine-learning https://github.com/immich-app/immich/releases
+ghcr.io/immich-app/immich-server https://github.com/immich-app/immich/releases
+gitea/act_runner https://gitea.com/gitea/act_runner/releases
+docker.gitea.com/gitea https://github.com/go-gitea/gitea/releases
+jellyfin/jellyfin https://github.com/jellyfin/jellyfin/releases
+lscr.io/linuxserver/qbittorrent https://github.com/linuxserver/docker-qbittorrent/releases
+phpmyadmin https://github.com/phpmyadmin/phpmyadmin/releases
+postgres https://www.postgresql.org/docs/release/
+ghcr.io/wg-easy/wg-easy https://github.com/wg-easy/wg-easy/releases
+caddy https://github.com/caddyserver/caddy/releases
